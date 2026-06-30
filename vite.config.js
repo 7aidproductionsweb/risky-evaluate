@@ -5,6 +5,7 @@ export default defineConfig(({ mode }) => {
   const backendBaseUrl = env.VITE_BACKEND_BASE_URL || "http://127.0.0.1:8787";
 
   return {
+    base: mode === "production" ? "/risky-evaluate/" : "/",
     server: {
       host: "127.0.0.1",
       port: 5173,
